@@ -1,0 +1,5 @@
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# Executa o script run_pipeline.sh a cada minuto como root
+* * * * * root /app/run_pipeline.sh >> /var/log/cron_pipeline.log 2>&1
